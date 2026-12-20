@@ -3,6 +3,7 @@
 *.pyc
 /build/
 /.mesonpy-*
+/.downloads
 
 # Windows prebuilt external libraries
 /prebuilt-x??
